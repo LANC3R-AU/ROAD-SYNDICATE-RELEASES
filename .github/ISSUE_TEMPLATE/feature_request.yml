@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest an improvement to ROAD SYNDICATE.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please keep suggestions focused and avoid sharing confidential crew information."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Suggested behaviour
+    validations:
+      required: true
